@@ -15,6 +15,21 @@ Wind tiles are much like dragon tiles, but a pung of a wind only scores points i
 Number tiles will usually make the bulk of your hand. You can make pungs of them, but you can also make chows. Number tiles only ever combine with other number tiles of the same suit.
 
 
+## Winning hands
+
+There are three kinds of winning hands in mahjong:
+
+* Regular hands, which consist of four melds and a pair. The vast majority of your hands will be of this type.
+* Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pair.
+* Thirteen Orphans, which consists of a pair of honor or terminal tiles and exactly one of each of the other kinds of honor and terminal tiles.
+
+After you win the hand, you will earn points depending on various criteria, mostly determined by the various patterns that occur in your hand. We call these criteria **yaku**, though other players may use the term **fan** with the same meaning.
+
+If your hand scores 0 points, you are given a token 1-point yaku called Chicken Hand. A chicken hand can be very useful for closing out the game once you've established a strong lead. All other yaku score at least 5 points, though, so a player who only goes for chicken hands is very easy to beat!
+
+Once you are more advanced, you may want to play with a 5-point minimum, meaning you are not allowed to call mahjong with a chicken hand.
+
+
 ## Blame
 
 When you call mahjong on a discard, the player who discarded the tile gets the blame. What does that mean? It means sometimes they have to pay more than the other players.
