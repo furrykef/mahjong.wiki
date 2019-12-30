@@ -25,9 +25,9 @@ Bob has discarded the 7. Hey, we can win on that tile! But we'll still finish in
 
 Yes! Alice discarded the 7! Call mahjong!
 
-Ah, wait. Alice has same-turn immunity! Alice saw that Bob discarded the 7, so she discarded it, too, thinking it was safe. The problem is, we could have called mahjong when Bob discarded the 7, so it is treated as if we had done so. The same-turn immunity rule means we cannot . Poor Bob gets the blame even though 
+Ah, wait. Alice has same-turn immunity! Alice saw that Bob discarded the 7, so she discarded it, too, thinking it was safe. The problem is, we could have called mahjong when Bob discarded the 7, so it is treated as if we had done so. The same-turn immunity rule means we cannot "target" Alice this way. Poor Bob gets the blame even though we initially passed up his discard.
 
-Now, Alice would not be safe if she had discarded the 7 on a later turn. As soon as we discard something, 
+Now, Alice would not have been safe if she had discarded the 7 on a later turn. As soon as we discard something, Alice's immunity from us vanishes.
 
 
 ## Nine Gates, and the same-turn immunity rule
