@@ -1,0 +1,43 @@
+## Blame
+
+When you call mahjong on a discard, the player who discarded the tile gets the blame. What does that mean? It means sometimes they have to pay more than the other players.
+
+If your hand scores 25 or less, all players pay that amount to you. But if your hand scores more than 25, the two losing players who do not take the blame pay only 25 points. The player with the blame pays the rest of the points you're entitled to!
+
+Let's take a look. Your hand will be worth a whopping 125 points if you draw an 8. If you draw the 8 yourself, all three players pay you 125 points, giving you a total of 375 points.
+
+Nope, you didn't get an 8. Throw away that west wind.
+
+Carl discarded the 8! Call mahjong!
+
+Now Carl gets the blame for giving you a winning hand. You're still entitled to 375 points, which is three times the base value of your hand. Alice and Bob have to pay you 25 points, but Carl is on the hook for the rest of it. He has to pay you a whopping 325 points!
+
+For this reason, you have to think about defense when there is any possibility of a big hand.
+
+
+## Same-turn immunity
+
+If you've played riichi mahjong, you should be familiar with furiten. Zung Jung mahjong doesn't have furiten, but it has something similar called the same-turn immunity rule. The essence of the rule is: **if the previous player has discarded a tile, it is always safe to discard that same tile**. Let's take a look at how it works.
+
+We have a ready hand. Let's discard the green dragon, since it's the one tile that doesn't fit into our hand.
+
+Bob has discarded the 7. Hey, we can win on that tile! But we'll still finish in second place if we take it from Bob. It's early in the hand and we have a lot of ways to hit our hand, so let's see if we can win off Alice and steal first place.
+
+Yes! Alice discarded the 7! Call mahjong!
+
+Ah, wait. Alice has same-turn immunity! Alice saw that Bob discarded the 7, so she discarded it, too, thinking it was safe. The problem is, we could have called mahjong when Bob discarded the 7, so it is treated as if we had done so. The same-turn immunity rule means we cannot . Poor Bob gets the blame even though 
+
+Now, Alice would not be safe if she had discarded the 7 on a later turn. As soon as we discard something, 
+
+
+## Nine Gates, and the same-turn immunity rule
+
+We already have a complete hand here, but once again you are very lucky indeed: you almost have the very rare Nine Gates yaku! This yaku has a very special scoring condition: it can only be completed when the concealed portion of your hand consists exactly of 1112345678999 of the same suit, and you draw or claim any tile of the same suit. So if you have 1112345678999 and you draw a 2, you get Nine Gates, but we started with 1112234567899 and drew a 9, so it won't count as Nine Gates. Y only have a Straight with a Flush. That's still a good hand (120 points), but not as good as Nine Gates (480 points)!
+
+It's early in the hand and our opponents are probably far from completing their hands, so instead of calling mahjong now, let's try to get Nine Gates. Let's discard the 2.
+
+Aha! Bob saw you discarded a 2, so he discarded another 2. The concealed portion of our hand is 1112345678999, the waiting pattern for Nine Gates, so it should count if we claim Bob's 2. Call mahjong!
+
+Wait, what? What just happened?
+
+Oh, that's right. We fell afoul of the same turn immunity rule again! You called mahjong on the same kind of tile you most recently discarded, so your hand is treated as though you had called mahjong before discarding the tile. We should have passed on calling mahjong for now and waited until we discarded something else -- unless of course we drew one of the tiles we're waiting on!
