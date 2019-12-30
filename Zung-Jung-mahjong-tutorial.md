@@ -67,7 +67,7 @@ Now, Alice would not have been safe if she had discarded the 7 on a later turn. 
 
 ## Nine Gates, and the same-turn immunity rule
 
-We already have a complete hand here, but once again you are very lucky indeed: you almost have the very rare Nine Gates yaku! This yaku has a very special scoring condition: it can only be completed when the concealed portion of your hand consists exactly of 1112345678999 of the same suit, and you draw or claim any tile of the same suit. So if you have 1112345678999 and you draw a 2, you get Nine Gates, but we started with 1112234567899 and drew a 9, so it won't count as Nine Gates. Y only have a Straight with a Flush. That's still a good hand (120 points), but not as good as Nine Gates (480 points)!
+We already have a complete hand here, but once again you are very lucky indeed: you almost have the very rare Nine Gates yaku! This yaku has a very special scoring condition: it can only be completed when the concealed portion of your hand consists exactly of 1112345678999 of the same suit, and you draw or claim any tile of the same suit. So if you have 1112345678999 and you draw a 2, you get Nine Gates, but we started with 1112234567899 and drew a 9, so it won't count as Nine Gates. So right now we only have a Straight with a Flush. That's still a good hand (120 points), but not as good as Nine Gates (480 points)!
 
 It's early in the hand and our opponents are probably far from completing their hands, so instead of calling mahjong now, let's try to get Nine Gates. Let's discard the 2.
 
