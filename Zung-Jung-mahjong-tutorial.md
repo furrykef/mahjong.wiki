@@ -1,3 +1,6 @@
+This tutorial is a work in progress. It is intended to eventually be integrated into the software.
+
+
 ## Dragons
 
 **A dragon tile can only combine with copies of itself.** It cannot combine with other tiles, not even other dragons. Dragon tiles cannot form chows, only pungs. This makes them less flexible, but on the upside, you gain points for making pungs of dragons. If you can make two pungs of dragons and a pair of the third, you get a lot of points, and if you make pungs of all three dragons, you get a **lot** of points!
