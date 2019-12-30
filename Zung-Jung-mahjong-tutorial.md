@@ -1,3 +1,20 @@
+## Dragons
+
+**A dragon tile can only combine with copies of itself.** It cannot combine with other tiles, not even other dragons. Dragon tiles cannot form chows, only pungs. This makes them less flexible, but on the upside, you gain points for making pungs of dragons. If you can make two pungs of dragons and a pair of the third, you get a lot of points, and if you make pungs of all three dragons, you get a **lot** of points!
+
+Dragon tiles can be good or bad. They are good when you have a pung of them. A pair of them is okay; they can act as the eyes of your hand or be upgraded later to a pung. A lone dragon is bad and usually should be discarded.
+
+
+## Winds
+
+Wind tiles are much like dragon tiles, but a pung of a wind only scores points if it is your seat wind. If you get three triplets of winds, though, or two triplets and a pair of winds, you still get a lot of points -- not as many as you would with dragons, since there are four winds but only three dragons. You get a boatload of points if you manage to get triplets of all four winds!
+
+
+## Number tiles
+
+Number tiles will usually make the bulk of your hand. You can make pungs of them, but you can also make chows. Number tiles only ever combine with other number tiles of the same suit.
+
+
 ## Blame
 
 When you call mahjong on a discard, the player who discarded the tile gets the blame. What does that mean? It means sometimes they have to pay more than the other players.
