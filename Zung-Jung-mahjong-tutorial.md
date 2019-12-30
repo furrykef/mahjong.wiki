@@ -20,7 +20,7 @@ Number tiles will usually make the bulk of your hand. You can make pungs of them
 There are three kinds of winning hands in mahjong:
 
 * Regular hands, which consist of four melds and a pair. The vast majority of your hands will be of this type.
-* Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pair.
+* Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pairs.
 * Thirteen Orphans, which consists of a pair of honor or terminal tiles and exactly one of each of the other kinds of honor and terminal tiles.
 
 After you win the hand, you will earn points depending on various criteria, mostly determined by the various patterns that occur in your hand. We call these criteria **yaku**, though other players may use the term **fan** with the same meaning.
