@@ -18,6 +18,32 @@ Wind tiles are much like dragon tiles, but a pung of a wind only scores points i
 Number tiles will usually make the bulk of your hand. You can make pungs of them, but you can also make chows. Number tiles only ever combine with other number tiles of the same suit.
 
 
+## Pung!
+
+If any opponent discards a tile you need to make a pung, you can call "Pung!" and take that tile to make an **open pung**.
+
+
+## Chow!
+
+If the opponent to your immediate left discards a tile you need to make a chow, you can call "Chow!" and take that tile to make an **open chow**. It's exactly like an open pung, except of course it's a chow.
+
+
+## Kong!
+
+If you have a pung on your rack and an opponent plays the fourth copy of that tile, you can call "Kong!" to take it and make an **open kong**. You cannot turn an open pung into a kong this way, only a closed pung.
+
+You can, however, turn an open pung into a kong if you draw the fourth tile yourself.
+
+If you have four of the same tile on your rack, you may declare a **closed kong**. This is face-down and is considered concealed. Note that the four tiles on your rack are **not** considered a kong until you do this.
+
+What's the point of forming a kong? The most obvious benefit is you get points. Having one kong gives you 5 points. Having two is worth 20 points. Having three is worth 120, and if you somehow manage to make four, that's worth a whopping 320 points!
+
+Aside from this, all kongs are counted as pungs for scoring purposes.
+
+
+## Mahjong!
+
+
 ## Winning hands
 
 There are three kinds of winning hands in mahjong:
