@@ -34,7 +34,7 @@ If you have a pung on your rack and an opponent plays the fourth copy of that ti
 
 You can, however, turn an open pung into a kong if you draw the fourth tile yourself.
 
-If you have four of the same tile on your rack, you may declare a **closed kong**. This is face-down and is considered concealed. Note that the four tiles on your rack are **not** considered a kong until you do this.
+If you have four of the same tile on your rack, you may declare a **closed kong**. This is face-down and is considered concealed. Note that the four tiles on your rack are **not** considered a kong until you do this. It would instead be considered two pairs, or a pung and an extra tile.
 
 What's the point of forming a kong? The most obvious benefit is you get points. Having one kong gives you 5 points. Having two is worth 20 points. Having three is worth 120, and if you somehow manage to make four, that's worth a whopping 320 points!
 
@@ -49,7 +49,7 @@ Aside from this, all kongs are counted as pungs for scoring purposes.
 There are three kinds of winning hands in mahjong:
 
 * Regular hands, which consist of four melds and a pair. The vast majority of your hands will be of this type.
-* Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pairs.
+* Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pairs, but only if it is not a kong.
 * Thirteen Orphans, which consists of a pair of honor or terminal tiles and exactly one of each of the other kinds of honor and terminal tiles.
 
 After you win the hand, you will earn points depending on various criteria, mostly determined by the various patterns that occur in your hand. We call these criteria **yaku**, though other players may use the term **fan** with the same meaning.
