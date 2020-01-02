@@ -14,14 +14,10 @@ This list is not intended to be exhaustive, but it comes close.
     * There is no prevalent wind; only your seat wind scores points as a triplet.
     * All Sequences (Pinfu) allows any pair and can be open.
     * Seven Pairs allows four of a kind to act as two pairs.
-    * There are yaku for One Kong and Two Kongs.
-    * There is a Two Concealed Triplets yaku.
-    * There are Small Three Winds and Big Three Winds yaku.
-    * There are yaku for Three Identical Sequences and Four Identical Sequences.
-    * There is a yaku for Small Three Similar Triplets.
-    * There are yaku for Three Consecutive Triplets and Four Consecutive Triplets.
     * There is a distinction between Mixed Lesser Terminals and Pure Lesser Terminals.
     * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
+    * The value of Thirteen Orphans does not depend on its wait. It is the same yaku whether you complete it with a 1-tile wait or a 13-tile wait.
+    * The following yaku are added: One Kong, Two Kongs, Two Concealed Triplets, Small Three Winds, Big Three Winds, Three Identical Sequences, Four Identical Sequences, Three Consecutive Triplets, Four Consecutive Triplets, Small Three Similar Triplets, Three Consecutive Triplets, Four Consecutive Triplets.
 * **Closed kongs (kans) are completely hidden.** This is actually a custom rule and not an official Zung Jung rule. The official rules say that the tiles are revealed immediately "for verification". Since this is a computer version, no verification is needed.
 * **There is no bonus for being in tenpai** when the hand reaches an exhaustive draw.
-* **(Optional) There is no scoring minimum.** A hand with no yaku is a valid winning hand and score a token 1 point. This makes the game rather more friendly to beginners. However, for serious play, we recommend a 5-point minimum, which is similar to riichi's requirement that every hand must have a yaku.
+* **(Optional) There is no scoring minimum.** A hand with no yaku (a "chicken hand") is a valid winning hand and scores a token 1 point. This makes the game rather more friendly to beginners. However, for serious play, we recommend a 5-point minimum, which is similar to riichi's requirement that every hand must have a yaku.
