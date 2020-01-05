@@ -3,7 +3,7 @@ This list is not intended to be exhaustive, but it comes close.
 * **There is no riichi call.** But you score 5 points for winning with a closed hand.
 * **The scoring system is much simpler.** There is no distinction between fu, han, and points.
 * **There are no dora.** Note that the lack of kandora means that kongs (kans) are much more common, since the kong is much less likely to benefit one's opponents.
-* **All losers pay.** Up to 25 points, there is no difference between "ron" and "tsumo". If a player declares "ron" and their hand has a base value of more than 25 points, then all other players pay 25 points and the discarder pays the remaining balance. (You can consider a 25-point hand to be roughly equivalent to a mangan in riichi: not super common, but not rare.)
+* **All losers pay.** Up to 25 points, there is no difference between "ron" and "tsumo". If a player declares "ron" and their hand has a base value of more than 25 points, then all other players pay 25 points and the discarder pays the remaining balance.
 * **The dealer never pays or receives extra.** The dealer is treated just like any other player.
 * **Players can never go bankrupt.** Because of this, we start players at 0 points instead of an arbitrary number.
 * **Winds rotate after every hand**, even if the dealer wins. This means a 2-round game will usually take rather less time than it would in riichi, and 4-round games are common.
