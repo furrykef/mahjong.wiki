@@ -6,4 +6,5 @@
 
 ## For developers
 
+* [[Game states]]
 * [[Zung Jung mahjong tutorial]] (intended to eventually be integrated into the software)
