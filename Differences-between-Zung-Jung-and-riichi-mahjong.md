@@ -10,14 +10,14 @@ This list is not intended to be exhaustive, but it comes close.
 * **There is no furiten.** But there is a "same-turn immunity" rule which has a similar effect to temporary furiten.
 * **All yaku can be scored with an open hand**, except for yaku that are closed by definition: Concealed Hand, Four Concealed Triplets, Seven Pairs, Thirteen Orphans, and Nine Gates. There are no yaku that decrease in value when the hand is open.
 * **A few of the yaku are different**, but not many. Note in particular:
-    * There is no bonus for winning by tsumo, even if your hand is closed.
-    * There is no prevalent wind; only your seat wind scores points as a triplet.
-    * All Sequences (Pinfu) allows any pair and can be open.
-    * Seven Pairs allows four of a kind to act as two pairs.
-    * There is a distinction between Mixed Lesser Terminals and Pure Lesser Terminals.
-    * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
-    * The value of Thirteen Orphans does not depend on its wait. It is the same yaku whether you complete it with a 1-tile wait or a 13-tile wait.
+  * There is no bonus for winning by tsumo, even if your hand is closed.
+  * There is no prevalent wind; only your seat wind scores points as a triplet.
+  * All Sequences (Pinfu) allows any pair and can be open.
+  * Seven Pairs allows four of a kind to act as two pairs.
+  * There is a distinction between Mixed Lesser Terminals and Pure Lesser Terminals.
+  * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
+  * The value of Thirteen Orphans does not depend on its wait. It is the same yaku whether you complete it with a 1-tile wait or a 13-tile wait.
     * The following yaku are added: One Kong, Two Kongs, Two Concealed Triplets, Small Three Winds, Big Three Winds, Three Identical Sequences, Four Identical Sequences, Three Consecutive Triplets, Four Consecutive Triplets, Small Three Similar Triplets, Three Consecutive Triplets, Four Consecutive Triplets.
 * **Closed kongs (kans) are completely hidden.** This is actually a custom rule and not an official Zung Jung rule. The official rules say that the tiles are revealed immediately "for verification". Since this is a computer version, no verification is needed.
 * **There is no bonus for being in tenpai** when the hand reaches an exhaustive draw.
-* **(Optional) There is no scoring minimum.** A hand with no yaku (a "chicken hand") is a valid winning hand and scores a token 1 point. This makes the game rather more friendly to beginners. However, for serious play, we recommend a 5-point minimum, which is similar to riichi's requirement that every hand must have a yaku.
+* **There is no scoring minimum.** A hand with no yaku (a "chicken hand") is a valid winning hand and scores a token 1 point. This makes the game rather more friendly to beginners. (There is a variant that we currently do not offer which requires a 5-point minimum, which is similar to riichi's requirement that every hand must have a yaku.)
