@@ -3,42 +3,42 @@ This tutorial is a work in progress. It is intended to eventually be integrated 
 
 ## Dragons
 
-**A dragon tile can only combine with copies of itself.** It cannot combine with other tiles, not even other dragons. Dragon tiles cannot form chows, only pungs. This makes them less flexible, but on the upside, you gain points for making pungs of dragons. If you can make two pungs of dragons and a pair of the third, you get a lot of points, and if you make pungs of all three dragons, you get a **lot** of points!
+**A dragon tile can only combine with copies of itself.** It cannot combine with other tiles, not even other dragons. Dragon tiles cannot form sequences, only triplets. This makes them less flexible, but on the upside, you gain points for making dragon triplets. If you can make triplets of two dragon types and a pair of the third type, you get a lot of points, and if you make triplets of all three dragons, you get a **lot** of points!
 
-Dragon tiles can be good or bad. They are good when you have a pung of them. A pair of them is okay; they can act as the eyes of your hand or be upgraded later to a pung. A lone dragon is bad and usually should be discarded.
+Dragon tiles can be good or bad. They are good when you have a triplet of them. A pair of them is okay; they can act as the eyes of your hand or be upgraded later to a triplet. A lone dragon is unlikely to form a set and usually should be discarded.
 
 
 ## Winds
 
-Wind tiles are much like dragon tiles, but a pung of a wind only scores points if it is your seat wind. If you get three triplets of winds, though, or two triplets and a pair of winds, you still get a lot of points -- not as many as you would with dragons, since there are four winds but only three dragons. You get a boatload of points if you manage to get triplets of all four winds!
+Wind tiles are much like dragon tiles, but a wind triplet only scores points if it is your seat wind. If you get three triplets of winds, though, or two triplets and a pair of winds, you still get a lot of points -- not as many as you would with dragons, since there are four winds but only three dragons. You get a boatload of points if you manage to get triplets of all four winds!
 
 
 ## Number tiles
 
-Number tiles will usually make the bulk of your hand. You can make pungs of them, but you can also make chows. Number tiles only ever combine with other number tiles of the same suit.
+Number tiles will usually make the bulk of your hand. You can make triplets of them, but you can also make sequences, which are much easier to make. Number tiles only ever combine with other number tiles of the same suit.
 
 
 ## Pung!
 
-If any opponent discards a tile you need to make a pung, you can call "Pung!" and take that tile to make an **open pung**.
+If any opponent discards a tile you need to make a triplet, you can call "Pung!" and take that tile to make an **open triplet**.
 
 
-## Chow!
+## Chi!
 
-If the opponent to your immediate left discards a tile you need to make a chow, you can call "Chow!" and take that tile to make an **open chow**. It's exactly like an open pung, except of course it's a chow.
+If the opponent to your immediate left discards a tile you need to make a sequence, you can call "Chi!" and take that tile to make an **open sequence**. It's exactly like an open triplet, except of course it's a sequence.
 
 
 ## Kong!
 
-If you have a pung on your rack and an opponent plays the fourth copy of that tile, you can call "Kong!" to take it and make an **open kong**. You cannot turn an open pung into a kong this way, only a closed pung.
+If you have a triplet on your rack and an opponent plays the fourth copy of that tile, you can call "Kong!" to take it and make an **open kong**. You cannot turn an open triplet into a kong this way, only a closed triplet.
 
-You can, however, turn an open pung into a kong if you draw the fourth tile yourself.
+You can, however, turn an open triplet into a kong if you draw the fourth tile yourself.
 
-If you have four of the same tile on your rack, then, on your turn, you may declare a **closed kong**. This is face-down and is considered concealed. Note that the four tiles on your rack are **not** considered a kong until you do this. It would instead be considered two pairs, or a pung and an extra tile.
+If you have four of the same tile on your rack, then, on your turn, you may declare a **closed kong**. This is face-down and is considered concealed. Note that the four tiles on your rack are **not** considered a kong until you do this. It would instead be considered two pairs, or a triplet and an extra tile.
 
-Finally, if you have an open pung and you have the fourth tile on your rack, then, on your turn, you may turn the open pung into an **added kong**. Be careful! If an opponent needs that tile to complete their hand, they may declare ron and **rob the kong** as if you had discarded it. (This is the only time a kong can be robbed. A closed kong cannot be robbed, and if you call kong on a discard and then another player calls ron, the ron cancels out your kong.) It is rare for a kong to be robbed, however, and it's not possible to rob a kong of honors, since your opponents don't have any tiles to meld it with.
+Finally, if you have an open triplet and you have the fourth tile on your rack, then, on your turn, you may turn the open triplet into an **added kong**. Be careful! If an opponent needs that tile to complete their hand, they may declare ron and **rob the kong** as if you had discarded it. (This is the only time a kong can be robbed. A closed kong cannot be robbed, and if you call kong on a discard and then another player calls ron, the ron cancels out your kong.) It is rare for a kong to be robbed, however, and it's not possible to rob a kong of honors, since your opponents don't have any tiles to meld it with.
 
-What's the point of forming a kong? The most obvious benefit is you get points. Having one kong gives you 5 points. Having two is worth 20 points. Having three is worth 120, and if you somehow manage to make four, that's worth a whopping 320 points! (Aside from this, all kongs are counted as pungs for scoring purposes.)
+What's the point of forming a kong? The most obvious benefit is you get points. Having one kong gives you 5 points. Having two is worth 20 points. Having three is worth 120, and if you somehow manage to make four, that's worth a whopping 480 points! (Aside from this, all kongs are counted as triplets for scoring purposes.)
 
 Another benefit is you get to draw another tile after forming a kong. If you're lucky enough for this tile to complete your hand, you get a bonus 10 points! Even if it doesn't, though, it may improve your hand in some other way.
 
@@ -52,11 +52,11 @@ There are three kinds of winning hands in mahjong:
 
 * Regular hands, which consist of four melds and a pair. The vast majority of your hands will be of this type.
 * Seven Pairs, which consists of, well, seven pairs. Four of a kind counts as two pairs, but only if it is not a kong.
-* Thirteen Orphans, which consists of a pair of honor or terminal tiles and exactly one of each of the other kinds of honor and terminal tiles.
+* Thirteen Terminals (often known as Thirteen Orphans), which consists of a pair of honor or terminal tiles and exactly one of each of the other kinds of honor and terminal tiles.
 
-After you win the hand, you will earn points depending on various criteria, mostly determined by the various patterns that occur in your hand. We call these criteria **yaku**, though other players may use the term **fan** with the same meaning.
+After you win the hand, you will earn points depending on various criteria, mostly determined by the various patterns that occur in your hand. Some people these criteria **yaku** or **fan**, but we just call them **scoring patterns**.
 
-If your hand scores 0 points, you are given a token 1-point yaku called Chicken Hand. A chicken hand can be very useful for closing out the game once you've established a strong lead. All other yaku score at least 5 points, though, so a player who only goes for chicken hands is very easy to beat!
+If your hand scores 0 points, you are given a token 1-point pattern called Chicken Hand. A chicken hand can be very useful for closing out the game once you've established a strong lead. All other patterns score at least 5 points, though, so a player who only goes for chicken hands is very easy to beat!
 
 Once you are more advanced, you may want to play with a 5-point minimum, meaning you are not allowed to win with a chicken hand.
 
@@ -80,7 +80,7 @@ For this reason, you have to think about defense when there is any possibility o
 
 ## Same-turn immunity
 
-If you've played riichi mahjong, you should be familiar with furiten. Zung Jung mahjong doesn't have furiten, but it has something similar called the same-turn immunity rule. The essence of the rule is: **if the previous player has discarded a tile, it is always safe to discard that same tile**. Let's take a look at how it works.
+If you've played riichi mahjong, you should be familiar with furiten. Zung Jung mahjong doesn't have furiten, but it has something similar called the same-turn immunity rule. The essence of the rule is: **if the previous player has just discarded a tile, it is always safe to discard that same tile**. Let's take a look at how it works.
 
 We have a ready hand. Let's discard the green dragon, since it's the one tile that doesn't fit into our hand.
 
