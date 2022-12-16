@@ -20,12 +20,20 @@ Number tiles will usually make the bulk of your hand. You can make triplets of t
 
 ## Pung!
 
-If any opponent discards a tile you need to make a triplet, you can call "Pung!" and take that tile to make an **open triplet**.
+If any opponent discards a tile you need to make a triplet, you can call "Pung!" and take that tile to make an **open triplet**. After doing this, it becomes your turn; you have 14 tiles and so you must discard a tile, and play continues counterclockwise. Any players in between you and the player who discarded the tile you punged miss their turn.
+
+There are a few disadvantages to declaring pung, so you won't want to do it every time it's possible:
+
+* It opens your hand, meaning you won't get the 5 points from Concealed Hand.
+* It reveals part of your hand. This may give your opponents an idea of what hand you're developing and how close you are to completing it. It will also sometimes alert them that a tile they want will now be hard or impossible to obtain. 
+* The set is "locked in". You can't break it up to form different sets.
+
+However, usually it will allow you to complete your hand faster, and this often outweighs the other factors.
 
 
 ## Chi!
 
-If the opponent to your immediate left discards a tile you need to make a sequence, you can call "Chi!" and take that tile to make an **open sequence**. It's exactly like an open triplet, except of course it's a sequence.
+If the opponent to your immediate left discards a tile you need to make a sequence, you can call "Chi!" and take that tile to make an **open sequence**. It's exactly like an open triplet, except of course it's a sequence, and it has the same advantages and disadvantages. Remember, though, that you can only call chi on the opponent who acts immediately before you. This is the only call that has this restriction.
 
 
 ## Kong!
@@ -38,12 +46,24 @@ If you have four of the same tile on your rack, then, on your turn, you may decl
 
 Finally, if you have an open triplet and you have the fourth tile on your rack, then, on your turn, you may turn the open triplet into an **added kong**. Be careful! If an opponent needs that tile to complete their hand, they may declare ron and **rob the kong** as if you had discarded it. (This is the only time a kong can be robbed. A closed kong cannot be robbed, and if you call kong on a discard and then another player calls ron, the ron cancels out your kong.) It is rare for a kong to be robbed, however, and it's not possible to rob a kong of honors, since your opponents don't have any tiles to meld it with.
 
+All kongs are still considered triplets.
+
+Regardless of how you form the kong, you draw a tile afterward (the fourth tile of the kong does not count toward your 14-tile hand) and take a turn.
+
 What's the point of forming a kong? The most obvious benefit is you get points. Having one kong gives you 5 points. Having two is worth 20 points. Having three is worth 120, and if you somehow manage to make four, that's worth a whopping 480 points! (Aside from this, all kongs are counted as triplets for scoring purposes.)
 
 Another benefit is you get to draw another tile after forming a kong. If you're lucky enough for this tile to complete your hand, you get a bonus 10 points! Even if it doesn't, though, it may improve your hand in some other way.
 
 
 ## Tsumo and ron
+
+When you draw a tile from the wall and it completes your hand—usually this means it gives you four sets and a pair—you may call "Tsumo!", declaring yourself the winner of the hand. The hand ends and your hand is then scored according to the various scoring patterns used in the game.
+
+If you are one tile away from a complete hand, and somebody discards a tile you can use to complete your hand, you may call "Ron!" and steal that tile to win the game. Ron is distinct from pung and chi and is not subject to the same rules:
+
+* Calling ron does not open your hand; i.e., you are eligible for Concealed Hand if ron is the only call you've made.
+* You may call ron to complete a pair or an irregular hand.
+* You may call ron on any player.
 
 
 ## Winning hands
