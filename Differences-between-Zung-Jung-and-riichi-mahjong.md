@@ -8,6 +8,7 @@ This list is not intended to be exhaustive, but it comes close.
 * **Players can never go bankrupt.** Because of this, we start players at 0 points instead of an arbitrary number.
 * **Winds rotate after every hand**, even if the dealer wins. This means a 2-round game will usually take rather less time than it would in riichi, and 4-round games are common.
 * **There is no furiten.** But there is a "same-turn immunity" rule which has a similar effect to temporary furiten.
+* **Call swapping is allowed.** You can call chi for 1-2-3 and discard a 4.
 * **All yaku can be scored with an open hand**, except for yaku that are closed by definition: Concealed Hand, Four Concealed Triplets, Seven Pairs, Thirteen Orphans, and Nine Gates. There are no yaku that decrease in value when the hand is open.
 * **A few of the yaku are different**, but not many. Note in particular:
   * There is no bonus for winning by tsumo, even if your hand is closed.
