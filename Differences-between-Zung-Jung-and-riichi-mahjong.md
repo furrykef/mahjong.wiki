@@ -13,7 +13,7 @@ This list is not intended to be exhaustive, but it comes close.
 * **A few of the yaku are different**, but not many. Note in particular:
   * There is no bonus for winning by tsumo, even if your hand is closed.
   * There is no prevalent wind; only your seat wind scores points as a triplet.
-  * All Sequences (Pinfu) allows any pair and can be open.
+  * All Sequences (Pinfu) allows any pair and and any wait, and it can be open.
   * Seven Pairs allows four of a kind to act as two pairs.
   * There is a distinction between Mixed Lesser Terminals and Pure Lesser Terminals.
   * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
