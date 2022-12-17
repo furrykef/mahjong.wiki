@@ -66,6 +66,13 @@ If you are one tile away from a complete hand, and somebody discards a tile you 
 * You may call ron on any player.
 
 
+## Conflicting calls
+
+* Pung and kong calls take precedence over chi calls. That is, if you call chi, another player may still call pung on the same tile, in which case that player takes the tile.
+* Ron calls take precedence over all other calls.
+* If multiple players call ron, the caller closest to the discarder (starting from the discarder's right, going counterclockwise) is the winner.
+
+
 ## Winning hands
 
 There are three kinds of winning hands in mahjong:
