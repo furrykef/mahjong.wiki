@@ -15,7 +15,6 @@ This list is not intended to be exhaustive, but it comes close.
   * There is no prevalent wind; only your seat wind scores points as a triplet.
   * All Sequences (Pinfu) allows any pair and and any wait, and it can be open.
   * Seven Pairs allows four of a kind to act as two pairs.
-  * There is a distinction between Mixed Lesser Terminals and Pure Lesser Terminals.
   * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
   * The value of Thirteen Orphans does not depend on its wait. It is the same yaku whether you complete it with a 1-tile wait or a 13-tile wait.
   * Blessing of Earth (Chiihou) is achieved by claiming the dealer's first discard, not by getting tsumo on your first turn. It is not valid if the dealer first declares a kong.
