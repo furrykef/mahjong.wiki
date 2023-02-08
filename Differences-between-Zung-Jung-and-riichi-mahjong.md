@@ -19,6 +19,7 @@ This list is not intended to be exhaustive, but it comes close.
   * Nine Gates must be "pure"; that is, you must have a 9-tile wait for it to score as Nine Gates.
   * The value of Thirteen Orphans does not depend on its wait. It is the same yaku whether you complete it with a 1-tile wait or a 13-tile wait.
   * Blessing of Earth (Chiihou) is achieved by claiming the dealer's first discard, not by getting tsumo on your first turn. It is not valid if the dealer first declares a kong.
+  * Final Draw (Haitei Raoyue) and Win on Kong (Rinshan Kaihou) may be scored together.
   * The following yaku are added:
     * One Kong
     * Two Kong
